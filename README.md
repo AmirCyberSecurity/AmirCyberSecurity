@@ -120,4 +120,22 @@
 </tr>
 </table>
 
+<h3 align="left">Centri Certificates:</h3>
+
+<table align="center">
+<tr>
+<th>Certificate</th>
+<th>ID</th>
+<th>View</th>
+</tr>
+
+<tr>
+<td>Introduction to Network Analysis</td>
+<td><code>654376549</code></td>
+<td align="center">
+<a href="https://github.com/AmirCyberSecurity/AmirCyberSecurity/blob/main/IntroductionToNetworkAnalysis.pdf"><img src="https://img.shields.io/badge/View-111111?style=for-the-badge&logo=github&logoColor=white"></a>
+</td>
+</tr>
+</table>
+
 <p align="left">Reach Me: <a href="https://mail.google.com/mail/?view=cm&fs=1&to=amircybersecurity@gmail.com">AmirCyberSecurity@gmail.com</a></p>
