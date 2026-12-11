@@ -139,8 +139,10 @@
 
 <tr>
 <td>Introduction To Penetration Testing</td>
-<td>177154714</td>
-<td><a href="https://github.com/AmirCyberSecurity/AmirCyberSecurity/blob/main/IntroductionToPenetrationTesting.pdf">View</a></td>
+<td><code>177154714</code></td>
+<td align="center">
+<a href="https://github.com/AmirCyberSecurity/AmirCyberSecurity/blob/main/IntroductionToPenetrationTesting.pdf"><img src="https://img.shields.io/badge/View-111111?style=for-the-badge&logo=github&logoColor=white"></a>
+</td>
 </tr>
 </table>
 
