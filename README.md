@@ -138,6 +138,14 @@
 </tr>
 
 <tr>
+<td>Introduction to OSINT</td>
+<td><code>245600911</code></td>
+<td align="center">
+<a href="https://github.com/AmirCyberSecurity/AmirCyberSecurity/blob/main/IntroductionToOSINT.pdf"><img src="https://img.shields.io/badge/View-111111?style=for-the-badge&logo=github&logoColor=white"></a>
+</td>
+</tr>
+
+<tr>
 <td>Introduction To Penetration Testing</td>
 <td><code>177154714</code></td>
 <td align="center">
