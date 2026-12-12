@@ -144,10 +144,9 @@
 </tr>
 
 <tr>
-<td>Centri</td>
 <td>Introduction to Digital Forensics</td>
-<td>234713434</td>
-<td><a href="https://github.com/AmirCyberSecurity/AmirCyberSecurity/blob/main/IntroductionToDigitalForensics.pdf" target="_blank"><img src="https://img.shields.io/badge/View-111111?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"></a></td>
+<td><code>234713434</code></td>
+<td align="center"><a href="https://github.com/AmirCyberSecurity/AmirCyberSecurity/blob/main/IntroductionToDigitalForensics.pdf"><img src="https://img.shields.io/badge/View-111111?style=for-the-badge&logo=tryhackme&logoColor=white"></a></td>
 </tr>
 
 <tr>
