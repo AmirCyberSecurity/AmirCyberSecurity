@@ -160,6 +160,15 @@
 <a href="https://github.com/AmirCyberSecurity/AmirCyberSecurity/blob/main/IntroductionToOSINT.pdf"><img src="https://img.shields.io/badge/View-111111?style=for-the-badge&logo=github&logoColor=white"></a>
 </td>
 </tr>
+
+<tr>
+<td>Centri</td>
+<td>Introduction to Dark Web</td>
+<td><code>684451825</code></td>
+<td align="center">
+<a href="https://github.com/AmirCyberSecurity/AmirCyberSecurity/blob/main/IntroductionToDarkWeb.pdf"><img src="https://img.shields.io/badge/View-111111?style=for-the-badge&logo=github&logoColor=white"></a>
+</td>
+</tr>
 </table>
 
 <p align="left">Reach Me: <a href="https://mail.google.com/mail/?view=cm&fs=1&to=amircybersecurity@gmail.com">AmirCyberSecurity@gmail.com</a></p>
