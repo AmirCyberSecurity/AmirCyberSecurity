@@ -136,6 +136,15 @@
 
 <tr>
 <td>Centri</td>
+<td>Introduction to Vulnerability Management</td>
+<td><code>808245100</code></td>
+<td align="center">
+<a href="https://github.com/AmirCyberSecurity/AmirCyberSecurity/blob/main/IntroductionToVulnerabilityManagement.pdf"><img src="https://img.shields.io/badge/View-111111?style=for-the-badge&logo=github&logoColor=white"></a>
+</td>
+</tr>
+
+<tr>
+<td>Centri</td>
 <td>Introduction to Network Analysis</td>
 <td><code>654376549</code></td>
 <td align="center">
