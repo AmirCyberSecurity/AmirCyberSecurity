@@ -163,6 +163,15 @@
 
 <tr>
 <td>Centri</td>
+<td>Introduction to Threat Hunting</td>
+<td><code>749013418</code></td>
+<td align="center">
+<a href="https://github.com/AmirCyberSecurity/AmirCyberSecurity/blob/main/IntroductionToThreatHunting.pdf"><img src="https://img.shields.io/badge/View-111111?style=for-the-badge&logo=github&logoColor=white"></a>
+</td>
+</tr>
+
+<tr>
+<td>Centri</td>
 <td>Introduction to OSINT</td>
 <td><code>245600911</code></td>
 <td align="center">
