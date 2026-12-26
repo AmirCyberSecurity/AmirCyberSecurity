@@ -127,6 +127,15 @@
 
 <tr>
 <td>Centri</td>
+<td>BTJA - Blue Team Junior Analyst</td>
+<td><code>136103889</code></td>
+<td align="center">
+<a href="https://github.com/AmirCyberSecurity/AmirCyberSecurity/blob/main/BTJA.pdf"><img src="https://img.shields.io/badge/View-111111?style=for-the-badge&logo=github&logoColor=white"></a>
+</td>
+</tr>
+
+<tr>
+<td>Centri</td>
 <td>Introduction To Penetration Testing</td>
 <td><code>177154714</code></td>
 <td align="center">
