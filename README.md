@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Amir</h1>
-<h3 align="center">Cybersecurity Specialist | Django Developer | OSINT Researcher</h3>
+<h3 align="center">Cybersecurity Specialist | Python Developer | Web Penetration Tester</h3>
 
 - I’m currently learning **Advanced OSINT, Penetration Testing, Linux Internals, and Network Security**.
 - Tools I use: **Nmap, Hydra, Nuclei, Metasploit, SQLmap, Gobuster, Burp Suite, and Wireshark**.
