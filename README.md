@@ -99,33 +99,6 @@
 </tr>
 
 <tr>
-<td>TryHackMe</td>
-<td>Cyber Security 101</td>
-<td><code>THM-CU46RJOTRC</code></td>
-<td align="center">
-<a href="https://github.com/AmirCyberSecurity/AmirCyberSecurity/blob/main/CyberSecurity101.pdf"><img src="https://img.shields.io/badge/View-111111?style=for-the-badge&logo=github&logoColor=white"></a>
-</td>
-</tr>
-
-<tr>
-<td>TryHackMe</td>
-<td>Pre Security</td>
-<td><code>THM-OHG7OWPNRE</code></td>
-<td align="center">
-<a href="https://github.com/AmirCyberSecurity/AmirCyberSecurity/blob/main/PreSecurity.pdf"><img src="https://img.shields.io/badge/View-111111?style=for-the-badge&logo=github&logoColor=white"></a>
-</td>
-</tr>
-
-<tr>
-<td>TryHackMe</td>
-<td>Pre Security (Legacy)</td>
-<td><code>THM-EEFPS2EHIV</code></td>
-<td align="center">
-<a href="https://github.com/AmirCyberSecurity/AmirCyberSecurity/blob/main/PreSecurityLegacy.pdf"><img src="https://img.shields.io/badge/View-111111?style=for-the-badge&logo=github&logoColor=white"></a>
-</td>
-</tr>
-
-<tr>
 <td>Centri</td>
 <td>BTJA - Blue Team Junior Analyst</td>
 <td><code>136103889</code></td>
@@ -140,60 +113,6 @@
 <td><code>177154714</code></td>
 <td align="center">
 <a href="https://github.com/AmirCyberSecurity/AmirCyberSecurity/blob/main/IntroductionToPenetrationTesting.pdf"><img src="https://img.shields.io/badge/View-111111?style=for-the-badge&logo=github&logoColor=white"></a>
-</td>
-</tr>
-
-<tr>
-<td>Centri</td>
-<td>Introduction to Vulnerability Management</td>
-<td><code>808245100</code></td>
-<td align="center">
-<a href="https://github.com/AmirCyberSecurity/AmirCyberSecurity/blob/main/IntroductionToVulnerabilityManagement.pdf"><img src="https://img.shields.io/badge/View-111111?style=for-the-badge&logo=github&logoColor=white"></a>
-</td>
-</tr>
-
-<tr>
-<td>Centri</td>
-<td>Introduction to Network Analysis</td>
-<td><code>654376549</code></td>
-<td align="center">
-<a href="https://github.com/AmirCyberSecurity/AmirCyberSecurity/blob/main/IntroductionToNetworkAnalysis.pdf"><img src="https://img.shields.io/badge/View-111111?style=for-the-badge&logo=github&logoColor=white"></a>
-</td>
-</tr>
-
-<tr>
-<td>Centri</td>
-<td>Introduction to Digital Forensics</td>
-<td><code>234713434</code></td>
-<td align="center">
-<a href="https://github.com/AmirCyberSecurity/AmirCyberSecurity/blob/main/IntroductionToDigitalForensics.pdf"><img src="https://img.shields.io/badge/View-111111?style=for-the-badge&logo=github&logoColor=white"></a>
-</td>
-</tr>
-
-<tr>
-<td>Centri</td>
-<td>Introduction to Threat Hunting</td>
-<td><code>749013418</code></td>
-<td align="center">
-<a href="https://github.com/AmirCyberSecurity/AmirCyberSecurity/blob/main/IntroductionToThreatHunting.pdf"><img src="https://img.shields.io/badge/View-111111?style=for-the-badge&logo=github&logoColor=white"></a>
-</td>
-</tr>
-
-<tr>
-<td>Centri</td>
-<td>Introduction to OSINT</td>
-<td><code>245600911</code></td>
-<td align="center">
-<a href="https://github.com/AmirCyberSecurity/AmirCyberSecurity/blob/main/IntroductionToOSINT.pdf"><img src="https://img.shields.io/badge/View-111111?style=for-the-badge&logo=github&logoColor=white"></a>
-</td>
-</tr>
-
-<tr>
-<td>Centri</td>
-<td>Introduction to Dark Web</td>
-<td><code>684451825</code></td>
-<td align="center">
-<a href="https://github.com/AmirCyberSecurity/AmirCyberSecurity/blob/main/IntroductionToDarkWeb.pdf"><img src="https://img.shields.io/badge/View-111111?style=for-the-badge&logo=github&logoColor=white"></a>
 </td>
 </tr>
 </table>
