@@ -117,4 +117,4 @@
 </tr>
 </table>
 
-<p align="left">Reach Me: <a href="https://mail.google.com/mail/?view=cm&fs=1&to=amircybersecurity@gmail.com">AmirCyberSecurity@gmail.com</a></p>
+<p align="left">Reach Me: <a href="mailto:amircybersecurity@gmail.com">AmirCyberSecurity@gmail.com</a></p>
