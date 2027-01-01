@@ -76,7 +76,7 @@
 <td>CompTIA Pentest+</td>
 <td><code>THM-KVPALTKIJR</code></td>
 <td align="center">
-<a href="https://tryhackme.com/certificate/THM-KVPALTKIJR"><img src="https://img.shields.io/badge/View-111111?style=for-the-badge&logo=tryhackme&logoColor=white"></a>
+<a href="https://github.com/AmirCyberSecurity/AmirCyberSecurity/blob/main/CompTIAPentest+.pdf"><img src="https://img.shields.io/badge/View-111111?style=for-the-badge&logo=github&logoColor=white"></a>
 </td>
 </tr>
 
@@ -85,7 +85,7 @@
 <td>Jr Penetration Tester (Legacy)</td>
 <td><code>THM-5KVIDNRPCL</code></td>
 <td align="center">
-<a href="https://tryhackme.com/certificate/THM-5KVIDNRPCL"><img src="https://img.shields.io/badge/View-111111?style=for-the-badge&logo=tryhackme&logoColor=white"></a>
+<a href="https://github.com/AmirCyberSecurity/AmirCyberSecurity/blob/main/JrPenetrationTesterLegacy.pdf"><img src="https://img.shields.io/badge/View-111111?style=for-the-badge&logo=github&logoColor=white"></a>
 </td>
 </tr>
 
@@ -94,7 +94,7 @@
 <td>Web Fundamentals (Legacy)</td>
 <td><code>THM-VI3Q7N3PBM</code></td>
 <td align="center">
-<a href="https://tryhackme.com/certificate/THM-VI3Q7N3PBM"><img src="https://img.shields.io/badge/View-111111?style=for-the-badge&logo=tryhackme&logoColor=white"></a>
+<a href="https://github.com/AmirCyberSecurity/AmirCyberSecurity/blob/main/WebFundamentals.pdf"><img src="https://img.shields.io/badge/View-111111?style=for-the-badge&logo=github&logoColor=white"></a>
 </td>
 </tr>
 
@@ -103,7 +103,7 @@
 <td>Cyber Security 101</td>
 <td><code>THM-CU46RJOTRC</code></td>
 <td align="center">
-<a href="https://tryhackme.com/certificate/THM-CU46RJOTRC"><img src="https://img.shields.io/badge/View-111111?style=for-the-badge&logo=tryhackme&logoColor=white"></a>
+<a href="https://github.com/AmirCyberSecurity/AmirCyberSecurity/blob/main/CyberSecurity101.pdf"><img src="https://img.shields.io/badge/View-111111?style=for-the-badge&logo=github&logoColor=white"></a>
 </td>
 </tr>
 
@@ -112,7 +112,7 @@
 <td>Pre Security</td>
 <td><code>THM-OHG7OWPNRE</code></td>
 <td align="center">
-<a href="https://tryhackme.com/certificate/THM-OHG7OWPNRE"><img src="https://img.shields.io/badge/View-111111?style=for-the-badge&logo=tryhackme&logoColor=white"></a>
+<a href="https://github.com/AmirCyberSecurity/AmirCyberSecurity/blob/main/PreSecurity.pdf"><img src="https://img.shields.io/badge/View-111111?style=for-the-badge&logo=github&logoColor=white"></a>
 </td>
 </tr>
 
@@ -121,7 +121,7 @@
 <td>Pre Security (Legacy)</td>
 <td><code>THM-EEFPS2EHIV</code></td>
 <td align="center">
-<a href="https://tryhackme.com/certificate/THM-EEFPS2EHIV"><img src="https://img.shields.io/badge/View-111111?style=for-the-badge&logo=tryhackme&logoColor=white"></a>
+<a href="https://github.com/AmirCyberSecurity/AmirCyberSecurity/blob/main/PreSecurityLegacy.pdf"><img src="https://img.shields.io/badge/View-111111?style=for-the-badge&logo=github&logoColor=white"></a>
 </td>
 </tr>
 
